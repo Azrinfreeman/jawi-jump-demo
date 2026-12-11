@@ -1,8 +1,8 @@
 # Jawi Jump — WebGL Demo
 
-Playable browser demo of **Jawi Jump**, a 3D endless runner built in Unity that teaches Jawi (the Arabic-script Malay alphabet) to young learners.
+Playable browser demo of **Jawi Jump**, a 3D runner built in Unity that teaches Jawi (the Arabic-script Malay alphabet) to young learners.
 
-A spoken Jawi word plays, the runner keeps moving, and the player steers into the card with the matching word to answer. Answering correctly clears the obstacle and earns stars; wrong answers cost a heart.
+A spoken Jawi word plays, the runner keeps moving, and the player taps the card with the matching word to answer. Answering correctly clears the obstacle and earns stars; wrong answers cost a heart.
 
 ## Play
 
@@ -10,7 +10,7 @@ Open the GitHub Pages site for this repository:
 
 - https://azrinfreeman.github.io/jawi-jump-demo/
 
-Create a player name on first launch (stored only in your browser), then pick a level and press Play. Swipe / arrow keys move between lanes and jump.
+Create a player name on first launch (stored only in your browser), then pick a level and press Play. The character runs and jumps on its own; tap or click a card to answer.
 
 ## Demo notes
 
